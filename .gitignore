@@ -1,0 +1,5 @@
+# personal Claude settings
+.claude/settings.local.json
+# Windows clutter
+Thumbs.db
+desktop.ini
